@@ -1,0 +1,31 @@
+{
+  "agent_name": "Outreach Coordinator",
+  "agent_id": "69996c65e3502b03b1c6e11a",
+  "description": "Coordinates the email drafting and follow-up scheduling workflow; routes investor data to sub-agents and aggregates the personalized draft email with calendar confirmation for user review",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "subject_line": "string",
+    "email_body": "string",
+    "investor_context": "string",
+    "personalization_points": ["string"],
+    "calendar_event_title": "string",
+    "calendar_event_date": "string",
+    "calendar_event_description": "string",
+    "calendar_confirmation": "string"
+  },
+  "example_response": {
+    "subject_line": "Re: Your EdTech Thesis + Our 3x Growth",
+    "email_body": "Dear Sarah, I noticed your recent investment in LearnCo and your focus on EdTech platforms...",
+    "investor_context": "Sarah Chen is a partner at Horizon Ventures, focused on EdTech and future of work.",
+    "personalization_points": [
+      "Portfolio company LearnCo operates in adjacent EdTech space",
+      "Fund thesis aligns with AI-powered learning"
+    ],
+    "calendar_event_title": "Follow-up: Sarah Chen @ Horizon Ventures",
+    "calendar_event_date": "2026-02-28",
+    "calendar_event_description": "Follow-up with Sarah Chen. Thesis: EdTech. Key points: 3x growth, $500K ask.",
+    "calendar_confirmation": "Calendar event created successfully for February 28, 2026."
+  }
+}

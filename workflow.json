@@ -1,0 +1,59 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Investor Details Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "outreach_coordinator",
+      "type": "Agent",
+      "label": "Outreach Coordinator (Manager)",
+      "nodeCategory": "agent",
+      "agent_id": "69996c65e3502b03b1c6e11a"
+    },
+    {
+      "id": "email_drafting_agent",
+      "type": "Agent",
+      "label": "Email Drafting Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69996c3b9f3636d6dd809834"
+    },
+    {
+      "id": "followup_scheduler_agent",
+      "type": "Agent",
+      "label": "Follow-Up Scheduler Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69996c53059cef658bf46cfe"
+    },
+    {
+      "id": "email_sender_agent",
+      "type": "Agent",
+      "label": "Email Sender Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69996c812361782dde9da416"
+    },
+    {
+      "id": "response_tracker_agent",
+      "type": "Agent",
+      "label": "Response Tracker Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69996c82059cef658bf46d07"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "outreach_coordinator" },
+    { "source": "outreach_coordinator", "target": "email_drafting_agent" },
+    { "source": "outreach_coordinator", "target": "followup_scheduler_agent" },
+    { "source": "outreach_coordinator", "target": "email_sender_agent" },
+    { "source": "email_sender_agent", "target": "response_tracker_agent" },
+    { "source": "response_tracker_agent", "target": "output_node" }
+  ]
+}

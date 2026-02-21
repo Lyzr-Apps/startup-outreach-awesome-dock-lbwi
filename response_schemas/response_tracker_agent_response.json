@@ -1,0 +1,41 @@
+{
+  "agent_name": "Response Tracker Agent",
+  "agent_id": "69996c82059cef658bf46d07",
+  "description": "Fetches recent emails from Gmail matching investor contacts, classifies responses as interested/follow-up needed/declined, and updates pipeline status; marks declined investors as closed with no further contact",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "pipeline_updates": [
+      {
+        "investor_name": "string",
+        "investor_email": "string",
+        "status": "string",
+        "response_summary": "string",
+        "recommended_action": "string"
+      }
+    ],
+    "total_checked": "number",
+    "summary": "string"
+  },
+  "example_response": {
+    "pipeline_updates": [
+      {
+        "investor_name": "Sarah Chen",
+        "investor_email": "sarah.chen@horizonvc.com",
+        "status": "interested",
+        "response_summary": "Replied expressing interest in learning more, asked for a deck and 30-min call next week.",
+        "recommended_action": "Send pitch deck and propose 3 meeting times for next week."
+      },
+      {
+        "investor_name": "John Park",
+        "investor_email": "john@parkventures.com",
+        "status": "no_response",
+        "response_summary": "No response received.",
+        "recommended_action": "Send follow-up email after 5 business days."
+      }
+    ],
+    "total_checked": 2,
+    "summary": "Checked 2 investors: 1 interested, 1 no response. Pipeline is progressing with Sarah Chen showing strong interest."
+  }
+}

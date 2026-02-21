@@ -1,0 +1,52 @@
+{
+  "agents": {
+    "outreach_coordinator": {
+      "agent_id": "69996c65e3502b03b1c6e11a",
+      "name": "Outreach Coordinator",
+      "type": "manager",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "managed_agents": ["69996c3b9f3636d6dd809834", "69996c53059cef658bf46cfe"]
+    },
+    "email_drafting_agent": {
+      "agent_id": "69996c3b9f3636d6dd809834",
+      "name": "Email Drafting Agent",
+      "type": "sub-agent",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "managed_by": "69996c65e3502b03b1c6e11a"
+    },
+    "followup_scheduler_agent": {
+      "agent_id": "69996c53059cef658bf46cfe",
+      "name": "Follow-Up Scheduler Agent",
+      "type": "sub-agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "managed_by": "69996c65e3502b03b1c6e11a",
+      "tools": ["GOOGLECALENDAR_CREATE_EVENT"]
+    },
+    "email_sender_agent": {
+      "agent_id": "69996c812361782dde9da416",
+      "name": "Email Sender Agent",
+      "type": "independent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "tools": ["GMAIL_SEND_EMAIL"]
+    },
+    "response_tracker_agent": {
+      "agent_id": "69996c82059cef658bf46d07",
+      "name": "Response Tracker Agent",
+      "type": "independent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "tools": ["GMAIL_FETCH_EMAILS"]
+    }
+  },
+  "agent_ids": {
+    "outreach_coordinator": "69996c65e3502b03b1c6e11a",
+    "email_drafting_agent": "69996c3b9f3636d6dd809834",
+    "followup_scheduler_agent": "69996c53059cef658bf46cfe",
+    "email_sender_agent": "69996c812361782dde9da416",
+    "response_tracker_agent": "69996c82059cef658bf46d07"
+  }
+}

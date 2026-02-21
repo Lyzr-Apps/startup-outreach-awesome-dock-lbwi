@@ -1,0 +1,31 @@
+FundPilot Investor Outreach App - UI Generation Complete
+
+Files modified:
+- app/globals.css - Updated with Dark Emerald theme (160 hue, dark background)
+- app/page.tsx - Complete FundPilot UI (1448 lines)
+
+Features built:
+1. Left sidebar navigation (Dashboard, Pipeline, New Outreach)
+2. Dashboard view with stats cards (Total, Awaiting, Interested, Closed)
+3. Pipeline view with status filter tabs and expandable table rows
+4. New Outreach modal with two-column form (Investor + Startup details)
+5. Review & Send screen with editable email, personalization insights, calendar event
+6. Response tracking via Response Tracker agent
+7. Sample data toggle with 5 realistic investor records
+8. Agent status panel showing all 5 agents with activity indicators
+9. Inline notification banners (no toast/sonner)
+10. localStorage persistence for investor pipeline data
+
+Agents integrated:
+- Outreach Coordinator (Manager): 69996c65e3502b03b1c6e11a
+- Email Drafting Agent: 69996c3b9f3636d6dd809834
+- Follow-Up Scheduler Agent: 69996c53059cef658bf46cfe
+- Email Sender Agent: 69996c812361782dde9da416
+- Response Tracker Agent: 69996c82059cef658bf46d07
+
+All agent calls use callAIAgent from @/lib/aiAgent.
+All response parsing uses robust parseAgentResponse with JSON/string/markdown handling.
+All array fields guarded with Array.isArray().
+All optional properties accessed with ?. operator.
+ErrorBoundary wraps all page content.
+No emojis, no toast, no OAuth, no custom fetch calls.

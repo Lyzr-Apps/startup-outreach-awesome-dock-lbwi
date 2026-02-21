@@ -1,0 +1,20 @@
+{
+  "agent_name": "Follow-Up Scheduler Agent",
+  "agent_id": "69996c53059cef658bf46cfe",
+  "description": "Creates a follow-up calendar event in Google Calendar set for the appropriate date based on outreach timing, with event details summarizing the investor context",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "event_title": "string",
+    "event_date": "string",
+    "event_description": "string",
+    "confirmation_message": "string"
+  },
+  "example_response": {
+    "event_title": "Follow-up: Sarah Chen @ Horizon Ventures",
+    "event_date": "2026-02-28",
+    "event_description": "Follow-up with Sarah Chen at Horizon Ventures. Thesis: EdTech, Future of Work. Key points: AI-powered learning platform, 3x user growth, $500K pre-seed ask. Talking points: Ask about LearnCo synergy, mention new partnership with university.",
+    "confirmation_message": "Calendar event created successfully for February 28, 2026 at 10:00 AM."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "agent_name": "Email Drafting Agent",
+  "agent_id": "69996c3b9f3636d6dd809834",
+  "description": "Researches investor's portfolio companies, thesis/focus areas using web search, and crafts a personalized outreach email incorporating the student's traction metrics and startup narrative",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "subject_line": "string",
+    "email_body": "string",
+    "investor_context": "string",
+    "personalization_points": ["string"]
+  },
+  "example_response": {
+    "subject_line": "Re: Your EdTech Thesis + Our 3x Growth",
+    "email_body": "Dear Sarah, I noticed your recent investment in LearnCo and your focus on EdTech platforms...",
+    "investor_context": "Sarah Chen is a partner at Horizon Ventures, focused on EdTech and future of work. Recent investments include LearnCo (Series A, 2024) and SkillPath (Seed, 2023).",
+    "personalization_points": [
+      "Investor's portfolio company LearnCo operates in adjacent EdTech space",
+      "Fund thesis aligns with our AI-powered learning platform",
+      "Recent blog post about student entrepreneurship"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "agent_name": "Email Sender Agent",
+  "agent_id": "69996c812361782dde9da416",
+  "description": "Sends the user-approved personalized email to the investor via Gmail, handling recipient address, subject line, and final email body as reviewed",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "status": "string",
+    "recipient_email": "string",
+    "subject_line": "string",
+    "confirmation_message": "string"
+  },
+  "example_response": {
+    "status": "sent",
+    "recipient_email": "sarah.chen@horizonvc.com",
+    "subject_line": "Re: Your EdTech Thesis + Our 3x Growth",
+    "confirmation_message": "Email successfully sent to sarah.chen@horizonvc.com with subject 'Re: Your EdTech Thesis + Our 3x Growth'."
+  }
+}
